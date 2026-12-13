@@ -1,0 +1,9 @@
+# 凭证与中间产物，绝不提交
+.token
+*.jsonl
+node_modules/
+*.log
+
+# 系统杂项
+.DS_Store
+Thumbs.db
